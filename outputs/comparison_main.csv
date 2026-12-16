@@ -1,0 +1,4 @@
+,P@5,P@10,MRR,nDCG@10
+Keyword: TF-IDF (docs),0.793,0.763,0.873,0.772
+Keyword: BM25 (chunks),0.77,0.722,0.907,0.746
+Semantic: sbert,0.874,0.852,0.957,0.865

@@ -1,0 +1,7 @@
+threshold,avg results kept (on-topic),precision of kept,avg results kept (off-topic)
+0.0,10.0,0.852,10.0
+0.3,10.0,0.852,0.333
+0.4,9.481,0.852,0.0
+0.5,5.185,0.898,0.0
+0.6,0.741,0.889,0.0
+0.7,0.0,,0.0

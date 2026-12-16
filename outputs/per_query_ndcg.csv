@@ -1,0 +1,28 @@
+query,Keyword: BM25 (chunks),Semantic: sbert,Hybrid (RRF),sem - bm25
+ounces recovered from the new deposit,1.0,0.646,0.934,-0.354
+bullion price jumps as investors seek safety,0.775,0.539,0.77,-0.236
+turbulence on the foreign currency markets,0.775,0.556,0.621,-0.219
+banks announce a change to their base lending charge,1.0,0.861,1.0,-0.139
+exchange rate moves after the finance ministers meeting,0.87,0.757,0.863,-0.113
+company agrees to be bought for cash per share,1.0,0.922,0.922,-0.078
+producing nations dispute export allowances for the bean,0.75,0.748,0.905,-0.002
+petroleum prices per barrel climb in the Gulf,1.0,1.0,1.0,0.0
+dockworkers walk out and stop vessels from loading,1.0,1.0,1.0,0.0
+rival firm launches a hostile takeover offer,1.0,1.0,1.0,0.0
+governments argue over taxes on imported goods,0.821,0.857,1.0,0.037
+fuel supplies and refinery stockpiles decline,0.852,0.936,1.0,0.084
+central banks step in to steady the dollar against the yen,0.863,1.0,1.0,0.137
+international organisation meets about brew prices,0.861,1.0,1.0,0.139
+freight carriers face congestion at harbours,0.738,0.89,0.922,0.152
+retaliation against foreign exporters flooding the domestic market,0.662,0.855,1.0,0.194
+cargo vessel hit while sailing through dangerous waters,0.78,1.0,0.915,0.22
+yield estimates for cereal crops this season,0.77,1.0,1.0,0.23
+purchase of a controlling stake in a competitor,0.725,1.0,0.927,0.275
+oil producing countries agree to limit output,0.71,1.0,1.0,0.29
+lenders reduce the price of borrowing money,0.551,0.849,0.936,0.297
+precious metal mine raises its yearly production,0.691,1.0,0.936,0.309
+farm ministry predicts a bumper harvest,0.612,0.922,0.766,0.309
+shipments of farm produce sold to overseas buyers,0.137,0.47,0.397,0.333
+cost of loans is expected to go up,0.393,0.776,0.64,0.383
+talks to shrink the gap between what a nation buys and sells abroad,0.462,0.922,0.757,0.46
+growers fear frost will hurt the beverage crop in South America,0.347,0.852,0.694,0.505

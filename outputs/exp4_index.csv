@@ -1,0 +1,4 @@
+index,build_s,latency_ms/query,recall@10 vs exact,nDCG@10 (task)
+flat,0.002,0.0987,1.0,0.865
+hnsw,0.667,0.0063,0.997,0.87
+ivf,0.026,0.0075,0.908,0.898

@@ -1,0 +1,10 @@
+sentence-transformers
+faiss-cpu
+rank_bm25
+scikit-learn
+pandas
+matplotlib
+nltk
+spacy
+jupyter
+nbformat

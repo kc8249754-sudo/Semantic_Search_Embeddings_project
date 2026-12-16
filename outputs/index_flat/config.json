@@ -1,0 +1,6 @@
+{
+  "chunk_size": 100,
+  "overlap": 20,
+  "index_type": "flat",
+  "model": "all-MiniLM-L6-v2 (384-d)"
+}
